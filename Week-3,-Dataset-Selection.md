@@ -1,6 +1,7 @@
 # Selecting a dataset for gene expression analysis
 
 Expected time to complete: 2 hours
+
 Actual time taken: ~2.5 hours
 
 In this journal entry, I will outline my steps in selecting a dataset for analysis for this course, specify my selection criteria and motivation for using this dataset, and summarize some key characteristics of the data that may be relevant to my downstream analysis.
