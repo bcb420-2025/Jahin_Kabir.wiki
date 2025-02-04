@@ -1,11 +1,16 @@
 # Selecting a dataset for gene expression analysis
 
+Expected time to complete: 2 hours
+Actual time taken: ~2.5 hours
+
 In this journal entry, I will outline my steps in selecting a dataset for analysis for this course, specify my selection criteria and motivation for using this dataset, and summarize some key characteristics of the data that may be relevant to my downstream analysis.
 
 ## Dataset
 GEO Accession Number: GSE232825
 
-Paper title: Transcriptomic signatures of chronic active antibody-mediated rejection deciphered by RNA sequencing of human kidney allografts
+Dataset title: Transcriptomics of Chronic Active Antibody-Mediated Rejection of Human Kidney Allografts and Identification of Intragraft Overexpression of Natural Kill Cell Cytotoxicity Gene Set
+
+Paper title: Transcriptomic signatures of chronic active antibody-mediated rejection deciphered by RNA sequencing of human kidney allografts 
 
 ## Background
 
@@ -21,15 +26,17 @@ Below is the GEO search term that I used to find human RNA-seq samples from kidn
 
 From the results I got, I looked for datasets that met the following requirements:
 
-1. RNA-seq, preferrably of total RNA (high breadth of coverage)
+1. RNA-seq, preferrably of total RNA (high breadth of coverage) (This dataset is total RNA)
 
-2. Sufficiently high number of samples - for this dataset, n = 57
+2. Counts data available (Yes, for this dataset)
 
-3. Interesting comparator groups - for the paper I selected, these were chronic active antibody-mediated rejection (CA-ABMR) (n=15), active antibody-mediated rejection (n=7), T-cell mediated rejection (TCMR) (n=17), non-rejection (n=8)
+3. Sufficiently high number of samples - for this dataset, n = 57
 
-4. Sufficient number of biological replicates for each comparator group (see above)
+4. Interesting comparator groups - for the paper I selected, these were chronic active antibody-mediated rejection (CA-ABMR) (n=15), active antibody-mediated rejection (n=7), T-cell mediated rejection (TCMR) (n=17), non-rejection (n=8)
 
-5. Recent publication
+5. Sufficient number of biological replicates for each comparator group (see above)
+
+6. Recent publication
 
 ## References
 
