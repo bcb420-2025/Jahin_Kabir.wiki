@@ -1,6 +1,7 @@
 ## Annotation Source 
 
-**Date:** Started 10th March 2025, Completed 12th March 2025
+**Date Started:** 10th March 2025
+**Date Completed:** Completed 12th March 2025
 
 **Objective:** To outline my process and rationale for choosing an annotation source (Edit: WikiPathways) for my analysis
 
