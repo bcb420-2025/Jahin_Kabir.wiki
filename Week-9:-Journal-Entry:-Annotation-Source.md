@@ -50,8 +50,8 @@ However, because this is an open-source database, the onus of reviewing and ensu
 ### **Where Can I Find This Data?**
 
 WikiPathways data is available for download from the following sources:
-- **WikiPathways Download Page:** [https://www.wikipathways.org/downloads/](https://www.wikipathways.org/downloads/)
-- **REST API for programmatic access:** [https://webservice.wikipathways.org/](https://webservice.wikipathways.org/)
+- **WikiPathways Download Page:** [https://www.wikipathways.org/#download](https://www.wikipathways.org/#download)
+- **REST API for programmatic access:** [https://webservice.wikipathways.org/ui/](https://webservice.wikipathways.org/ui/)
 
 Pathways relevant to immune responses and transplant rejection can be retrieved directly from the website or through the API.
 
