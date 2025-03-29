@@ -49,4 +49,6 @@ Next, we want to look at patterns of gene expression in this data -> How do we d
 
 They both involve the following workflow: extract gene list from omics experiment -> perform pathway enrichment analysis -> visualize -> interpret. However, they differ in the genes that are considered for enrichment analysis. 
 
+### GSEA
 
+- Non-thresholded
